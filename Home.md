@@ -29,5 +29,5 @@ If you have made your way to this page, it's likely you either want to use Alche
   * Arrow Properties
   * Overrideable Methods
   * Custom Alchemical Arrow Entities
-* The ArrowRegistry
+* The ArrowRegistry (Beyond Registration)
 * Custom Arrow Properties
