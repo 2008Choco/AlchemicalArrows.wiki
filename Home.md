@@ -1,6 +1,6 @@
 # AlchemicalArrows Wiki
 
-If you have made your way to this page, it's likely you either want to use AlchemicalArrows 3 on your server or learn how to create custom arrows using the API. This wiki serves to inform you on as much as AlchemicalArrows 3 has to offer. If you have any further questions that were not addressed by any of the topics on this wiki, please do not hesitate to join [my Discord support server](https://discord.gg/djrzzYB/) and request that a page be added. Alternatively, contribute a page for yourself!
+If you have made your way to this page, it's likely you either want to use AlchemicalArrows 3 on your server or learn how to create custom arrows using the API. This wiki serves to inform you on as much as AlchemicalArrows 3 has to offer. If you have any further questions that were not addressed by any of the topics on this wiki, please do not hesitate to join [my Discord support server](https://discord.gg/djrzzYB/) and request that a page is added. Alternatively, contribute a page for yourself!
 
 ## Using AlchemicalArrows
 * Commands
@@ -25,9 +25,9 @@ If you have made your way to this page, it's likely you either want to use Alche
 * Cauldron Crafting
 
 ## Developing for AlchemicalArrows
-* Creating a Custom Alchemical Arrow
-  * Arrow Properties
-  * Overrideable Methods
-  * Custom Alchemical Arrow Entities
-* The ArrowRegistry (Beyond Registration)
-* Custom Arrow Properties
+* [[Creating a Custom Alchemical Arrow|Creating a Custom Alchemical Arrow]]
+  * [[Arrow Properties|Arrow Properties]]
+  * [[Overrideable Methods|Overrideable Methods]]
+  * [[Alchemical Arrow Entities|Alchemical Arrow Entities]]
+* [[The ArrowRegistry (Beyond Registration)]]
+* [[Custom Arrow Properties|Custom Arrow Properties]]
