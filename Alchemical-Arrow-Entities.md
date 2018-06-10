@@ -1,7 +1,7 @@
 # Alchemical Arrow Entities
 **NOTE:** This topic assumes a basic understanding of the Java programming language. Basic concepts will not be reviewed
 
-In very specific situations, your arrow may need to hold additional data whilst in the world. If you've read the [[Creating a Custom Alchemical Arrow|Creating a Custom Alchemical Arrow]] wiki page, you will know that `AlchemicalArrow` implementations are nothing more than data classes that provide a template of sorts for new arrows. As such, it cannot store arrow-specific data. With the addition of the AlchemicalArrowEntity(LINK TO DOC) class, data may be held in an object which is mapped directly to the in-world arrow.
+In very specific situations, your arrow may need to hold additional data whilst in the world. If you've read the [[Creating a Custom Alchemical Arrow|Creating a Custom Alchemical Arrow]] wiki page, you will know that `AlchemicalArrow` implementations are nothing more than data classes that provide a template of sorts for new arrows. As such, it cannot store arrow-specific data. With the addition of the `AlchemicalArrowEntity` class, data may be held in an object which is mapped directly to the in-world arrow.
 
 ## default AlchemicalArrowEntity createNewArrow(Arrow) & The Water Arrow
 In [[the last wiki page|Overrideable Methods]], 10 methods were listed as overrideable in the `AlchemicalArrow` class. While those methods may be useful for the majority of developers, there is still one final method that was not yet covered, the default `createNewArrow(Arrow)` method. The default implementation found in `AlchemicalArrow` is as follows:
