@@ -1,3 +1,5 @@
+[[AlchemicalArrows Wiki|Home]]
+
 ### Developing for AlchemicalArrows
 * [[Creating a Custom Alchemical Arrow|Creating a Custom Alchemical Arrow]]
   * [[Arrow Properties|Arrow Properties]]
