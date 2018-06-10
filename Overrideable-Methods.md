@@ -116,11 +116,10 @@ public class AlchemicalArrowCake extends AlchemicalArrow {
     private final NamespacedKey key;
     private final ItemStack item;
 
-    public AlchemicalArrowCake(AlchemicalArrows plugin) { // Instance of MyPlugin in constructor. Used for NamespacedKey
-        this.key = new NamespacedKey(plugin, "cake"); // Arrow ID of "myplugin:cake"
+    public AlchemicalArrowCake(AlchemicalArrows plugin) {
+        this.key = new NamespacedKey(plugin, "cake");
         this.item = new ItemStack(Material.ARROW);
 
-        // Giving our item a name
         ItemMeta meta = item.getItemMeta();
         meta.setDisplayName(ChatColor.LIGHT_PURPLE + "Cake Arrow");
         this.item.setItemMeta(meta);
@@ -136,12 +135,12 @@ public class AlchemicalArrowCake extends AlchemicalArrow {
 
     @Override
     public String getDisplayName() {
-        return ChatColor.LIGHT_PURPLE + "Cake Arrow"; // Or, item.getItemMeta().getDisplayName();
+        return ChatColor.LIGHT_PURPLE + "Cake Arrow";
     }
 
     @Override
     public ItemStack getItem() {
-        return item.clone(); // NOTE: Keep this ItemStack immutable! It should be cloned!
+        return item.clone();
     }
 
     @Override
