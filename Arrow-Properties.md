@@ -12,17 +12,17 @@ Before being able to set properties for arrows, the use of an arrow's PropertyMa
 `ArrowProperty` is a class added in AlchemicalArrows 3 that specifies a single-value property type. While this object does not necessarily hold data itself, it acts as a unique key (and in fact, is a Keyed object) and may be used to create custom properties. See [[Custom Arrow Properties|Custom Arrow Properties]] for more information on how to take advantage of custom properties. For our purposes, we really only care about the default properties, all of which are listed as constants in the `ArrowProperty` class. They are as follows:
 
 ### alchemicalarrows:skeletons_can_shoot
-Defined by ArrowProperty#SKELETONS_CAN_SHOOT(LINK TO DOC)
+Defined by [ArrowProperty#SKELETONS_CAN_SHOOT](https://choco.gg/javadocs/alchemicalarrows/wtf/choco/arrows/api/property/ArrowProperty.html#SKELETONS_CAN_SHOOT)
 
 A property of type `boolean` that defines whether skeletons are capable of shooting the alchemical arrow. If `true`, the arrow will be shot randomly by skeletons. If `false`, it will not be part of the skeleton's arsenal. This property's default value is `true`.
 
 ### alchemicalarrows:allow_infinity
-Defined by ArrowProperty#ALLOW_INFINITY(LINK TO DOC)
+Defined by [ArrowProperty#ALLOW_INFINITY](https://choco.gg/javadocs/alchemicalarrows/wtf/choco/arrows/api/property/ArrowProperty.html#ALLOW_INFINITY)
 
 A property of type `boolean` that defines whether players are permitted to use the alchemical arrow with the infinity bow enchantment. If `true`, alchemical arrows shot with the infinity enchantment will not decrease in count as usual. If `false`, the arrow will be shot as if the infinity enchantment were ignored. This property's default value is `false`
 
 ### alchemicalarrows:skeleton_loot_weight
-Defined by ArrowProperty#SKELETON_LOOT_WEIGHT(LINK TO DOC)
+Defined by [ArrowProperty#SKELETON_LOOT_WEIGHT](https://choco.gg/javadocs/alchemicalarrows/wtf/choco/arrows/api/property/ArrowProperty.html#SKELETON_LOOT_WEIGHT)
 
 A property of type `double` that defines the weighted chance that a skeleton may drop this arrow as loot in place of a regular arrow. If this property is set to `0.0`, it is impossible for skeletons to drop the alchemical arrow. This property's default value is `10.0`
 
