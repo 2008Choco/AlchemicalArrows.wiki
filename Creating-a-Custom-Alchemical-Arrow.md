@@ -33,9 +33,9 @@ As you can see, we're prompted with 3 methods that must be overridden: `#getKey(
 ### Mandatory Methods
 [#getKey()](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Keyed.html#getKey--): The unique identification for your arrow. The use of a NamespacedKey allows for name clashing between plugins. For example, `foo:cake` does not necessarily have the same properties as `bar:cake`. By convention, the ID should be all lowercase and use underscores in place of spaces. Alphanumeric if possible.
 
-\#getDisplayName()(LINK TO DOC): Your arrow's display name. What's returned here should be expected to be displayed in chat. It may be colourized or formatted however you like.
+[#getDisplayName()](https://choco.gg/javadocs/alchemicalarrows/wtf/choco/arrows/api/AlchemicalArrow.html#getDisplayName--): Your arrow's display name. What's returned here should be expected to be displayed in chat. It may be colourized or formatted however you like.
 
-\#getItem()(LINK TO DOC): Returns the ItemStack that represents your arrow. The arrow **MUST** be of type [Material#ARROW](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html#ARROW) and must not be null, otherwise an exception will be thrown upon registration.
+[#getItem()](https://choco.gg/javadocs/alchemicalarrows/wtf/choco/arrows/api/AlchemicalArrow.html#getItem--): Returns the ItemStack that represents your arrow. The arrow **MUST** be of type [Material#ARROW](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html#ARROW) and must not be null, otherwise, an exception will be thrown upon registration.
 
 
 ## Populating Our Class
