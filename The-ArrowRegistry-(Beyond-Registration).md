@@ -1,5 +1,5 @@
 # The ArrowRegistry (Beyond Registration)
-The ArrowRegistry(LINK TO DOC) is the most powerful features in AlchemicalArrows 3, though it's used primarily for internal registration, handling of in-world entities and mapping them to their alchemical representations. While it may be an internal registration class, it is available for use and provides some useful methods with regards to the registration and manipulation of existing arrows.
+The [ArrowRegistry](https://choco.gg/javadocs/alchemicalarrows/wtf/choco/arrows/registry/ArrowRegistry.html) is the most powerful features in AlchemicalArrows 3, though it's used primarily for internal registration, handling of in-world entities and mapping them to their alchemical representations. While it may be an internal registration class, it is available for use and provides some useful methods with regards to the registration and manipulation of existing arrows.
 
 ## Retrieving an Instance
 Yes, the ArrowRegistry does have static methods to register, unregister and retrieve `AlchemicalArrow` implementations, but there are also a bunch of non-static methods related to the interaction of in-world arrows. Because they are not static, an instance of the registry is required. No, this registry is not a singleton, but the `AlchemicalArrows` class does have a method to retrieve an instance of it!
