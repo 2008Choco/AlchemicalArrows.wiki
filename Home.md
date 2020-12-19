@@ -6,8 +6,9 @@ If you have made your way to this page, it's likely you either want to use Alche
 * Commands
 * Permission Nodes
 * Configuring AlchemicalArrows
-* Default Arrows (15):
+* Default Arrows (16):
   * Air
+  * Chain
   * Confusion
   * Darkness
   * Death
