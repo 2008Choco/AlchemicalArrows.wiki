@@ -26,7 +26,7 @@ If you have made your way to this page, it's likely you either want to use Alche
 * Cauldron Crafting
 
 ## Developing for AlchemicalArrows
-Please be aware that Javadocs for the most recent version of the AlchemicalArrows API are available at https://choco.gg/javadocs/alchemicalarrows/
+Please be aware that Javadocs for the most recent version of the AlchemicalArrows API are available at https://choco.wtf/javadocs/alchemicalarrows/
 * [[Creating a Custom Alchemical Arrow|Creating a Custom Alchemical Arrow]]
   * [[Arrow Properties|Arrow Properties]]
   * [[Overrideable Methods|Overrideable Methods]]
